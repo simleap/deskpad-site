@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remote Deskpad Support</title>
+<style>
+  body { font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; color: #1d1d1f; background: #fff; }
+  h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  li { margin-bottom: 0.4rem; }
+  @media (prefers-color-scheme: dark) { body { color: #f5f5f7; background: #000; } a { color: #6cb4ff; } }
+</style>
+</head>
+<body>
+<h1>Remote Deskpad Support</h1>
+<p>Remote Deskpad (the name on your Home Screen is Deskpad) turns your iPhone into a trackpad,
+keyboard, and live view of your Mac or Windows PC. It connects directly to a computer you own over
+your local network or a VPN. There is no Deskpad account and no cloud desktop.</p>
+
+<h2>Connect to a Mac</h2>
+<ol>
+  <li>On the Mac, choose Apple menu &gt; System Settings, click General in the sidebar, then click Sharing.</li>
+  <li>If Remote Management is on, turn it off. Screen Sharing and Remote Management can’t be on at the same time.</li>
+  <li>Click the Info button (i) next to Screen Sharing, then turn on Screen Sharing.</li>
+  <li>Turn on “VNC viewers may control screen with password” and set a password. Remote Deskpad is a VNC viewer, so it
+  needs this.</li>
+  <li>Note the address shown on that sheet, or the Mac’s name ending in .local at the bottom of Sharing. You can also
+  use the Mac’s IP address. The default port is 5900. Keep the Mac awake.</li>
+  <li>In the app, tap + to add the Mac, or pick it under Nearby. Sign in with the Mac’s user name and password, or
+  with the VNC password you set.</li>
+</ol>
+
+<h2>Connect to a Windows PC</h2>
+<p>Windows doesn’t include a built-in VNC server, so install one first.</p>
+<ol>
+  <li>Install a free VNC server such as TightVNC or UltraVNC (RealVNC Server is also an option).</li>
+  <li>Set a password in the VNC server so only you can connect. In TightVNC, open the tray icon, and on the Server tab
+  turn on “Require VNC authentication” and set the primary password.</li>
+  <li>Allow the VNC server through Windows Firewall if Windows asks.</li>
+  <li>Find the PC’s IPv4 address (Settings &gt; Network &amp; internet, or run <code>ipconfig</code> in Command
+  Prompt). The default port is 5900.</li>
+  <li>In the app, tap + and enter the PC’s address and the VNC password.</li>
+</ol>
+<p>The same steps are in the app: tap the question mark on the Computers screen.</p>
+
+<h2>Tips</h2>
+<ul>
+  <li>Your iPhone and the computer should be on the same Wi-Fi network, or connected over a VPN.</li>
+  <li>If the app can’t find computers nearby, check that Local Network access is on for Deskpad in the iOS Settings
+  app.</li>
+  <li>Keep the computer awake while you use it.</li>
+  <li>Screen sharing sessions are not encrypted after sign-in. Use Remote Deskpad on a network you trust, or over a VPN.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:simleap@gmail.com">simleap@gmail.com</a>. Please include your iPhone or iPad
+model, iOS version, and the kind of computer you are connecting to.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
