@@ -1,8 +1,10 @@
-# Remote Deskpad site
+# Remote Deskpad site (moved)
 
-Public support and privacy pages for [Remote Deskpad](https://github.com/simleap/deskpad).
+The Remote Deskpad pages moved to the Shopi Studio site:
 
-The app source stays in the private `simleap/deskpad` repository. This repository exists only so GitHub Pages can serve these files.
+- Product page: https://shopi-studio.app/deskpad/
+- Privacy policy: https://shopi-studio.app/deskpad/privacy
+- Terms of use: https://shopi-studio.app/deskpad/terms
+- Support: https://shopi-studio.app/deskpad/support
 
-- Support: https://simleap.github.io/deskpad-site/support.html
-- Privacy policy: https://simleap.github.io/deskpad-site/privacy.html
+This repository stays so that the old GitHub Pages addresses (https://simleap.github.io/deskpad-site/) redirect to the new pages. Do not delete it.
